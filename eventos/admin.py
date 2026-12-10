@@ -10,4 +10,4 @@ class InscripcionInline(admin.TabularInline):
 class InscripcionAdmin(admin.ModelAdmin):
     list_display = ("usuario", "evento", "cantidad", "creada")
     list_filter = ("evento",)
-    search_fields = ("usuario _username", "evento _nombre")
+    search_fields = ("usuario__username", "evento__nombre")
